@@ -10,4 +10,3 @@ But now, you have a whole repository to fix up. It takes ages, and you **DO** lo
 ## Moral of the story
 Make sure to ***ALWAYS*** have a backup or copy that closely mirrors your code.
 Do not neglect setting up branch protections either.
-Speaking of...
